@@ -194,11 +194,7 @@
   }
 
   .section_aside {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .section_aside .section__cards {
-    grid-column: span 2;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
   .section_factors .section__title {
@@ -239,7 +235,12 @@
     flex-direction: row;
   }
 
+  .section_aside,
   .section_factors .section__cards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .section_aside .section__cards {
+    grid-column: span 2;
   }
 }
